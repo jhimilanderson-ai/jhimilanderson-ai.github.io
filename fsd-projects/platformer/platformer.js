@@ -31,22 +31,25 @@ $(function () {
 
 
     // TODO 2 - Create Platforms
-    createPlatform( 500, 0, 100, 100, "red");
-    createPlatform( );
-    createPlatform( );
-    createPlatform( );
-    createPlatform( );
+    createPlatform(550, 350, 400, 20, "red");
+    createPlatform(175, 690, 200, 20, "blue");
+    createPlatform(525, 650, 200, 20, "black" );
+    createPlatform(850, 500, 200, 20, "orange");
+    createPlatform(1100, 450, 200, 20, "yellow");
 
       
 
 
 
     // TODO 3 - Create Collectables
+    createCollectable("database", 500, 850);
+    createCollectable("database", 600, 550);
+    createCollectable("database", 800, 550);
 
-
-
-    
     // TODO 4 - Create Cannons
+    createCannon("top", 700, 2000);
+    createCannon("right", 600, 2000);
+    createCannon("top", 1200, 2000);
 
 
     
